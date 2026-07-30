@@ -1,0 +1,75 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id Int @id @default(autoincrement())
+
+  username String @unique
+  email    String @unique
+  password String
+
+  role   String
+  access String
+
+  expiresAt DateTime?
+
+  blocked Boolean @default(false)
+
+  createdAt DateTime @default(now())
+
+  purchases Purchase[]
+}
+
+model News {
+  id Int @id @default(autoincrement())
+
+  title   String
+  slug    String @unique
+  excerpt String
+  content String
+  image   String?
+
+  createdAt DateTime @default(now())
+}
+
+model Purchase {
+  id Int @id @default(autoincrement())
+
+  paymentId String @unique
+
+  userId Int
+
+  product    String
+  accessType String
+  price      Int
+  currency   String @default("RUB")
+
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([createdAt])
+}
+
+model SiteSettings {
+  id Int @id @default(autoincrement())
+
+  projectName String
+  description String
+
+  registrationEnabled  Boolean @default(true)
+  notificationsEnabled Boolean @default(true)
+
+  primaryColor String @default("#22c55e")
+
+  seasonEndDate        DateTime?
+  seasonEndDateUnknown Boolean   @default(true)
+
+  updatedAt DateTime @updatedAt
+}

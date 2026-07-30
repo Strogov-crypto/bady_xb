@@ -1,0 +1,443 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050505;
+  --foreground: #ffffff;
+
+  --primary: #22c55e;
+  --primary-light: #4ade80;
+  --primary-lighter: #86efac;
+  --primary-dark: #16a34a;
+  --primary-darker: #15803d;
+
+  --primary-rgb: 34 197 94;
+  --primary-contrast: #000000;
+
+  --primary-soft: rgb(34 197 94 / 0.1);
+  --primary-soft-15: rgb(34 197 94 / 0.15);
+  --primary-soft-20: rgb(34 197 94 / 0.2);
+  --primary-soft-30: rgb(34 197 94 / 0.3);
+
+  --primary-border: rgb(34 197 94 / 0.35);
+  --primary-glow: rgb(34 197 94 / 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+/* ==========================================
+   ОСНОВНОЙ ЦВЕТ ТЕКСТА
+   ========================================== */
+
+[class~="text-green-300"],
+[class~="text-emerald-300"] {
+  color: var(--primary-lighter) !important;
+}
+
+[class~="text-green-400"],
+[class~="text-emerald-400"] {
+  color: var(--primary-light) !important;
+}
+
+[class~="text-green-500"],
+[class~="text-emerald-500"] {
+  color: var(--primary) !important;
+}
+
+[class~="text-green-600"],
+[class~="text-emerald-600"],
+[class~="text-green-700"],
+[class~="text-emerald-700"] {
+  color: var(--primary-dark) !important;
+}
+
+/* ==========================================
+   ОСНОВНЫЕ ФОНЫ
+   ========================================== */
+
+[class~="bg-green-300"],
+[class~="bg-emerald-300"] {
+  background-color:
+    var(--primary-lighter) !important;
+}
+
+[class~="bg-green-400"],
+[class~="bg-emerald-400"] {
+  background-color:
+    var(--primary-light) !important;
+}
+
+[class~="bg-green-500"],
+[class~="bg-emerald-500"] {
+  background-color:
+    var(--primary) !important;
+}
+
+[class~="bg-green-600"],
+[class~="bg-emerald-600"] {
+  background-color:
+    var(--primary-dark) !important;
+}
+
+/* Прозрачные фоны */
+
+[class~="bg-green-400/10"],
+[class~="bg-green-500/10"],
+[class~="bg-emerald-400/10"],
+[class~="bg-emerald-500/10"],
+[class~="bg-green-500/[0.05]"],
+[class~="bg-green-400/[0.05]"] {
+  background-color:
+    var(--primary-soft) !important;
+}
+
+[class~="bg-green-400/15"],
+[class~="bg-green-500/15"],
+[class~="bg-emerald-400/15"],
+[class~="bg-emerald-500/15"] {
+  background-color:
+    var(--primary-soft-15) !important;
+}
+
+[class~="bg-green-400/20"],
+[class~="bg-green-500/20"],
+[class~="bg-emerald-400/20"],
+[class~="bg-emerald-500/20"] {
+  background-color:
+    var(--primary-soft-20) !important;
+}
+
+[class~="bg-green-400/30"],
+[class~="bg-green-500/30"],
+[class~="bg-emerald-400/30"],
+[class~="bg-emerald-500/30"] {
+  background-color:
+    var(--primary-soft-30) !important;
+}
+
+/* ==========================================
+   ГРАНИЦЫ
+   ========================================== */
+
+[class~="border-green-300"],
+[class~="border-green-400"],
+[class~="border-green-500"],
+[class~="border-green-600"],
+[class~="border-emerald-400"],
+[class~="border-emerald-500"] {
+  border-color:
+    var(--primary) !important;
+}
+
+[class~="border-green-400/20"],
+[class~="border-green-500/20"],
+[class~="border-emerald-400/20"],
+[class~="border-emerald-500/20"] {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.2
+    ) !important;
+}
+
+[class~="border-green-400/30"],
+[class~="border-green-500/30"],
+[class~="border-emerald-400/30"],
+[class~="border-emerald-500/30"] {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.3
+    ) !important;
+}
+
+[class~="border-green-400/40"],
+[class~="border-green-500/40"],
+[class~="border-emerald-400/40"],
+[class~="border-emerald-500/40"] {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.4
+    ) !important;
+}
+
+[class~="border-green-500/50"],
+[class~="border-emerald-500/50"] {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.5
+    ) !important;
+}
+
+/* ==========================================
+   HOVER
+   ========================================== */
+
+[class~="hover:text-green-300"]:hover,
+[class~="hover:text-emerald-300"]:hover {
+  color:
+    var(--primary-lighter) !important;
+}
+
+[class~="hover:text-green-400"]:hover,
+[class~="hover:text-green-500"]:hover,
+[class~="hover:text-emerald-400"]:hover,
+[class~="hover:text-emerald-500"]:hover {
+  color: var(--primary) !important;
+}
+
+[class~="hover:bg-green-300"]:hover,
+[class~="hover:bg-emerald-300"]:hover {
+  background-color:
+    var(--primary-lighter) !important;
+}
+
+[class~="hover:bg-green-400"]:hover,
+[class~="hover:bg-emerald-400"]:hover {
+  background-color:
+    var(--primary-light) !important;
+}
+
+[class~="hover:bg-green-500"]:hover,
+[class~="hover:bg-emerald-500"]:hover {
+  background-color:
+    var(--primary) !important;
+}
+
+[class~="hover:bg-green-500/10"]:hover,
+[class~="hover:bg-green-400/10"]:hover {
+  background-color:
+    var(--primary-soft) !important;
+}
+
+[class~="hover:border-green-400"]:hover,
+[class~="hover:border-green-500"]:hover,
+[class~="hover:border-emerald-400"]:hover,
+[class~="hover:border-emerald-500"]:hover {
+  border-color:
+    var(--primary) !important;
+}
+
+[class~="hover:border-green-400/30"]:hover,
+[class~="hover:border-green-500/30"]:hover {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.3
+    ) !important;
+}
+
+[class~="hover:border-green-400/40"]:hover,
+[class~="hover:border-green-500/40"]:hover {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.4
+    ) !important;
+}
+
+/* ==========================================
+   FOCUS
+   ========================================== */
+
+[class~="focus:border-green-400"]:focus,
+[class~="focus:border-green-500"]:focus,
+[class~="focus:border-emerald-400"]:focus,
+[class~="focus:border-emerald-500"]:focus {
+  border-color:
+    var(--primary) !important;
+}
+
+[class~="focus:border-green-500/50"]:focus,
+[class~="focus:border-green-400/50"]:focus {
+  border-color:
+    rgb(
+      var(--primary-rgb) /
+        0.5
+    ) !important;
+}
+
+/* ==========================================
+   ACCENT ДЛЯ CHECKBOX
+   ========================================== */
+
+[class~="accent-green-400"],
+[class~="accent-green-500"],
+[class~="accent-emerald-400"],
+[class~="accent-emerald-500"] {
+  accent-color:
+    var(--primary) !important;
+}
+
+/* ==========================================
+   ГРАДИЕНТЫ
+   ========================================== */
+
+[class~="from-green-300"],
+[class~="from-emerald-300"] {
+  --tw-gradient-from:
+    var(--primary-lighter)
+    var(--tw-gradient-from-position) !important;
+
+  --tw-gradient-to:
+    rgb(
+      var(--primary-rgb) /
+        0
+    )
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="from-green-400"],
+[class~="from-emerald-400"] {
+  --tw-gradient-from:
+    var(--primary-light)
+    var(--tw-gradient-from-position) !important;
+
+  --tw-gradient-to:
+    rgb(
+      var(--primary-rgb) /
+        0
+    )
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="from-green-500"],
+[class~="from-emerald-500"] {
+  --tw-gradient-from:
+    var(--primary)
+    var(--tw-gradient-from-position) !important;
+
+  --tw-gradient-to:
+    rgb(
+      var(--primary-rgb) /
+        0
+    )
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="from-green-600"],
+[class~="from-emerald-600"] {
+  --tw-gradient-from:
+    var(--primary-dark)
+    var(--tw-gradient-from-position) !important;
+
+  --tw-gradient-to:
+    rgb(
+      var(--primary-rgb) /
+        0
+    )
+    var(--tw-gradient-to-position) !important;
+}
+
+
+[class~="to-green-200"],
+[class~="to-emerald-200"],
+[class~="to-green-300"],
+[class~="to-emerald-300"] {
+  --tw-gradient-to:
+    var(--primary-lighter)
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="to-green-400"],
+[class~="to-emerald-400"] {
+  --tw-gradient-to:
+    var(--primary-light)
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="to-green-500"],
+[class~="to-emerald-500"] {
+  --tw-gradient-to:
+    var(--primary)
+    var(--tw-gradient-to-position) !important;
+}
+
+[class~="to-green-600"],
+[class~="to-emerald-600"] {
+  --tw-gradient-to:
+    var(--primary-dark)
+    var(--tw-gradient-to-position) !important;
+}
+
+/* ==========================================
+   ТЕНИ И СВЕЧЕНИЕ
+   ========================================== */
+
+[class~="shadow-[0_0_50px_rgba(34,197,94,.4)]"],
+[class~="shadow-[0_0_50px_rgba(34,197,94,.35)]"] {
+  box-shadow:
+    0 0 50px
+    var(--primary-glow) !important;
+}
+
+[class~="shadow-[0_0_80px_rgba(34,197,94,.15)]"] {
+  box-shadow:
+    0 0 80px
+    rgb(
+      var(--primary-rgb) /
+        0.15
+    ) !important;
+}
+
+/* ==========================================
+   КНОПКИ С ЧЁРНЫМ ТЕКСТОМ
+   ========================================== */
+
+[class~="bg-green-300"][class~="text-black"],
+[class~="bg-green-400"][class~="text-black"],
+[class~="bg-green-500"][class~="text-black"],
+[class~="bg-emerald-400"][class~="text-black"],
+[class~="bg-emerald-500"][class~="text-black"] {
+  color:
+    var(--primary-contrast) !important;
+}
+
+/* Выделение текста */
+
+::selection {
+  color:
+    var(--primary-contrast);
+
+  background:
+    var(--primary);
+}
+.primary-text-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--primary-light),
+    var(--primary-lighter),
+    #ffffff
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.primary-background-gradient {
+  background-image: linear-gradient(
+    to bottom right,
+    var(--primary-light),
+    var(--primary-dark)
+  );
+}
